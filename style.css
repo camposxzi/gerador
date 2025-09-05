@@ -1,0 +1,277 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+    background-color: #2E2E2E;
+}
+
+/* menu */
+.topo {
+    width: 100%;
+    height: 80px;
+    background-color: #315231;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.h1 {
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* Links do menu */
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #f4f4f4;
+    text-decoration: underline;
+}
+
+/* Botões do menu (sem fundo branco feio) */
+.nav-links button {
+    background-color: transparent;
+    /* remove o fundo */
+    color: white;
+    /* texto branco */
+    border: none;
+    /* sem borda */
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 10px 20px;
+    transition: color 0.3s, background-color 0.3s;
+    border-radius: 5px;
+    /* opcional: cantos arredondados */
+}
+
+.nav-links button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    /* leve destaque */
+    color: #A7D129;
+    /* muda a cor do texto ao hover */
+}
+
+/* partes a demais */
+.h2 {
+    text-align: center;
+    margin-top: 20px;
+    color: whitesmoke;
+}
+
+/* botão principal da página */
+.button-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 40px 0;
+}
+
+.button-container button {
+    padding: 17px 40px;
+    border-radius: 50px;
+    cursor: pointer;
+    border: 0;
+    background-color: white;
+    box-shadow: rgb(0 0 0 / 5%) 0 0 8px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    font-size: 15px;
+    transition: all 0.5s ease;
+}
+
+.button-container button:hover {
+    letter-spacing: 3px;
+    background-color: hsl(261deg 80% 48%);
+    color: hsl(0, 0%, 100%);
+    box-shadow: rgb(93 24 220) 0px 7px 29px 0px;
+}
+
+.button-container button:active {
+    letter-spacing: 3px;
+    background-color: hsl(261deg 80% 48%);
+    color: hsl(0, 0%, 100%);
+    box-shadow: rgb(93 24 220) 0px 0px 0px 0px;
+    transform: translateY(10px);
+    transition: 100ms;
+}
+
+@media screen and (max-width: 480px) {
+    .button-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+/* Gerador de Senha */
+.titulo {
+    text-align: center;
+    margin-top: 20px;
+    color: whitesmoke;
+    font-size: 45px;
+    font-weight: bold;
+}
+
+
+/* input da senha */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+.input {
+    width: 100%;
+    max-width: 220px;
+    height: 45px;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1.5px solid lightgrey;
+    outline: none;
+    transition: all 0.3s cubic-bezier(0.19, 1, 0.22, 1);
+    box-shadow: 0px 0px 20px -18px;
+    display: block;
+    margin: 0 auto;
+}
+
+.input:hover {
+    border: 2px solid lightgrey;
+    box-shadow: 0px 0px 20px -17px;
+}
+
+.input:active {
+    transform: scale(0.95);
+}
+
+.input:focus {
+    border: 2px solid grey;
+}
+
+/* texto do gerador de senha */
+.texto {
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    color: whitesmoke;
+    margin-top: 20px;
+}
+
+/* botão de gerar senha */
+.botao {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    gap: 20px;
+}
+
+.comprimento {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    gap: 20px;
+}
+
+.check-boxes {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    gap: 20px;
+}
+
+
+
+.botoes {
+    display: flex;
+    justify-content: center;  
+    align-items: center;       
+    gap: 1em;                
+    margin: 30px 0;
+    flex-wrap: wrap;           
+}
+
+/* botões */
+.button {
+    background-color: transparent;
+    color: #fff;
+    width: 8.5em;
+    height: 2.9em;
+    border: #3654ff 0.2em solid;
+    border-radius: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5em;
+    font-size: 1em;
+    transition: all 0.6s ease;
+    cursor: pointer;
+    position: relative;
+}
+
+.button:hover {
+    background-color: #3654ff;
+}
+
+
+.button svg {
+    width: 1.6em;
+    height: 1.6em;
+    transition: all 0.6s ease;
+}
+
+.button:hover svg {
+    transform: translateX(5px);
+}
+
+.text {
+    display: inline-block;
+}
+
+
+@media (max-width: 500px) {
+    .button {
+        width: 7em;
+        height: 2.5em;
+        font-size: 0.9em;
+    }
+
+    .button svg {
+        width: 1.3em;
+        height: 1.3em;
+    }
+
+    .botoes {
+        gap: 0.5em;
+    }
+}
+
+
+/* QR Code */
+.texto {
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    color: whitesmoke;
+    margin-top: 20px;
+}
+
+#qrcode {
+    margin-top: 20px;
+    text-align: center; 
+}

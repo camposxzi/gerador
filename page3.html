@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="topo">
+        <div class="h1">SecurityGenerator 🔐</div>
+
+        <nav class="nav-links">
+            <button id="btn-home">Home</button>
+            <button id="btn-senha-menu">Gerar Senhas</button>
+            <button id="btn-qr-menu">Gerar QR Code</button>
+        </nav>
+    </div>
+
+    <body>
+
+<div class="texto">
+    Gerador de QR Code
+</div>
+ <br>
+ <br>
+
+<input type="text" id="link" placeholder="Digite o link aqui" class="input">
+
+<div class="botoes">
+   
+    <div class="button" onclick="gerarQRCode()">
+        <svg xmlns="http://www.w3.org/2000/svg" 
+             fill="none" 
+             viewBox="0 0 24 24" 
+             stroke-width="1.5" 
+             stroke="currentColor" 
+             class="w-6 h-6">
+            <path stroke-linecap="round" 
+                  stroke-linejoin="round" 
+                  d="M4.5 12h15m0 0l-6.75-6.75M19.5 12l-6.75 6.75"></path>
+        </svg>
+        <div class="text">Gerar QR Code</div>
+    </div>
+</div>
+
+
+<div id="qrcode"></div>
+
+
+        <script src="script.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+        <script>
+            function gerarQRCode() {
+                const link = document.getElementById('link').value.trim();
+                const qrcodeDiv = document.getElementById('qrcode');
+
+                qrcodeDiv.innerHTML = "";
+
+                if (!link) {
+                    alert("Digite um link válido!");
+                    return;
+                }
+
+
+                QRCode.toCanvas(link, { width: 200, margin: 2 }, function (error, canvas) {
+                    if (error) {
+                        console.error(error);
+                    } else {
+                        qrcodeDiv.appendChild(canvas);
+                    }
+                });
+            }
+        </script>
+
+    </body>
+
+</html>
